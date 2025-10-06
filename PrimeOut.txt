@@ -1,0 +1,6 @@
+Type in a whole number > 2 (e.g., 19) to test if prime: 8
+8 is not a prime number.
+Type in yes to test another number, no to quit: yes
+Type in a whole number > 2 (e.g., 19) to test if prime: 9
+9 is not a prime number.
+Type in yes to test another number, no to quit: no
